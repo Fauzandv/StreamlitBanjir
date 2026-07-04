@@ -1,0 +1,6 @@
+streamlit
+streamlit-folium
+geopandas
+pandas
+joblib
+folium
